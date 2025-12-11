@@ -1,0 +1,1 @@
+const r=require('express').Router();const c=require('../controllers/matchController');const {authRequired}=require('../middleware/authMiddleware');r.get('/',c.list);r.post('/',authRequired,c.create);r.post('/:id/join',authRequired,c.join);r.post('/:id/finish',authRequired,c.finish);module.exports=r;

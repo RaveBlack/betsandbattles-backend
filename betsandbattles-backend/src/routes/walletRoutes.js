@@ -1,0 +1,1 @@
+const r=require('express').Router();const c=require('../controllers/walletController');const {authRequired}=require('../middleware/authMiddleware');r.get('/me',authRequired,c.me);r.post('/deposit',authRequired,c.deposit);r.post('/withdraw',authRequired,c.withdraw);module.exports=r;
